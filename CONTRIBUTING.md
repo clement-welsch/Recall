@@ -354,3 +354,7 @@ Current development priorities include:
 These are development directions, not guarantees that the features are already implemented.
 
 Refer to the README and project issues for the latest status.
+
+## DesignerUIX review methods
+
+Use the [project-specific review checklist](docs/designeruix-methods.md) for changes to user-facing behavior. See [#30](https://github.com/clement-welsch/Recall/issues/30).
